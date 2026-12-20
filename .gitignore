@@ -1,0 +1,35 @@
+﻿# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Environments
+.venv/
+venv/
+.cvenv/
+
+# Credentials
+.env
+.env.*
+!.env.example
+credentials.json
+secrets.json
+*.pem
+*.key
+*.pfx
+
+# IDE and OS
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
+
+# Generated outputs and local datasets
+outputs/
+submission/data/
+
+# Private academic deliverables
+*.pdf
+*.zip
+*.log
+*.tmp
