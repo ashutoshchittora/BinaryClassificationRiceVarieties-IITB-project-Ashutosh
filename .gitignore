@@ -29,7 +29,6 @@ outputs/
 submission/data/
 
 # Private academic deliverables
-*.pdf
 *.zip
 *.log
 *.tmp
